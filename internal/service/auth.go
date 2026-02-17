@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/fatihrizqon/go-fiber-service/internal/delivery/http/request"
-	"github.com/fatihrizqon/go-fiber-service/internal/entity"
-	"github.com/fatihrizqon/go-fiber-service/internal/repository"
-	"github.com/fatihrizqon/go-fiber-service/internal/util"
+	"github.com/fatihrizqon/tax-control-engine/internal/delivery/http/request"
+	"github.com/fatihrizqon/tax-control-engine/internal/entity"
+	"github.com/fatihrizqon/tax-control-engine/internal/repository"
+	"github.com/fatihrizqon/tax-control-engine/internal/util"
 	"github.com/go-playground/validator/v10"
 	"golang.org/x/crypto/bcrypt"
 )

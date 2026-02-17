@@ -3,7 +3,7 @@ package response
 import (
 	"time"
 
-	"github.com/fatihrizqon/go-fiber-service/internal/entity"
+	"github.com/fatihrizqon/tax-control-engine/internal/entity"
 	"github.com/google/uuid"
 )
 

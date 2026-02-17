@@ -1,7 +1,7 @@
 package database
 
 import (
-	"github.com/fatihrizqon/go-fiber-service/internal/entity"
+	"github.com/fatihrizqon/tax-control-engine/internal/entity"
 	"gorm.io/gorm"
 )
 

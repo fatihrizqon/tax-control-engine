@@ -1,17 +1,18 @@
 package route
 
 import (
-	_ "github.com/fatihrizqon/go-fiber-service/docs"
-	"github.com/fatihrizqon/go-fiber-service/internal/delivery/handler"
+	_ "github.com/fatihrizqon/tax-control-engine/docs"
+	"github.com/fatihrizqon/tax-control-engine/internal/delivery/handler"
 	"github.com/gofiber/fiber/v2"
 	"github.com/gofiber/swagger"
 )
 
 type RouteConfig struct {
-	App            *fiber.App
-	UserHandler    *handler.UserHandler
-	AuthHandler    *handler.AuthHandler
-	AuthMiddleware fiber.Handler
+	App                  *fiber.App
+	UserHandler          *handler.UserHandler
+	AuthHandler          *handler.AuthHandler
+	AuthMiddleware       fiber.Handler
+	TaxProjectionHandler *handler.TaxProjectionHandler
 }
 
 func (rc *RouteConfig) Setup() {
@@ -22,6 +23,8 @@ func (rc *RouteConfig) Setup() {
 func (rc *RouteConfig) SetupGuestRoute() {
 	rc.App.Post("/api/v1/auth/login", rc.AuthHandler.Login)
 	rc.App.Post("/api/v1/auth/refresh", rc.AuthHandler.Refresh)
+
+	rc.App.Post("/api/v1/tax/projection", rc.TaxProjectionHandler.Upload)
 
 	rc.App.Get("/swagger/*", swagger.HandlerDefault)
 }

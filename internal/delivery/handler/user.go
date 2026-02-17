@@ -1,11 +1,11 @@
 package handler
 
 import (
-	"github.com/fatihrizqon/go-fiber-service/internal/delivery/http/request"
-	"github.com/fatihrizqon/go-fiber-service/internal/delivery/http/response"
-	"github.com/fatihrizqon/go-fiber-service/internal/entity"
-	"github.com/fatihrizqon/go-fiber-service/internal/service"
-	"github.com/fatihrizqon/go-fiber-service/internal/util"
+	"github.com/fatihrizqon/tax-control-engine/internal/delivery/http/request"
+	"github.com/fatihrizqon/tax-control-engine/internal/delivery/http/response"
+	"github.com/fatihrizqon/tax-control-engine/internal/entity"
+	"github.com/fatihrizqon/tax-control-engine/internal/service"
+	"github.com/fatihrizqon/tax-control-engine/internal/util"
 	"github.com/gofiber/fiber/v2"
 	"github.com/google/uuid"
 )

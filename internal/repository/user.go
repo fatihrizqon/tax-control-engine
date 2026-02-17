@@ -3,8 +3,8 @@ package repository
 import (
 	"strings"
 
-	"github.com/fatihrizqon/go-fiber-service/internal/entity"
-	"github.com/fatihrizqon/go-fiber-service/internal/util"
+	"github.com/fatihrizqon/tax-control-engine/internal/entity"
+	"github.com/fatihrizqon/tax-control-engine/internal/util"
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 )
